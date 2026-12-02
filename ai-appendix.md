@@ -285,7 +285,7 @@ import src.identification as ident        # unchanged; skip if already imported 
 
 # ---------------- configuration ----------------
 CUTOFF     = 25.0
-Y, D, Z, R = "earnings", "enrol", "distance", "prior_earn"
+Y, D, Z, R = "earnings", "enroll", "distance", "prior_earn"
 EXTRA_COVS = ["education", "age"]          # optional covariates; prior_earn is always in OLS/IV
 H_EXPECTED = 8.36                          # your reported MSE-optimal RD bandwidth
 BW_MULTS   = [0.5, 0.75, 1.0, 1.25, 1.5, 2.0]
